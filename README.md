@@ -1,3 +1,5 @@
+> **MOVED (2026-06-02):** fresh-copied to `ui-modules/react-browser-native-event-listener`. This repo is archived; new work happens in `ui-modules`.
+
 # react-browser-native-event-listener [![npm version](https://img.shields.io/npm/v/react-native-listener.svg?style=flat)](https://www.npmjs.org/package/react-native-listener) [![npm downloads](https://img.shields.io/npm/dm/react-native-listener.svg?style=flat)](https://www.npmjs.org/package/react-native-listener)
 
 > A utility component to allow easy access to browser native events.
